@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; script-src 'sha256-U9t2JQ2lJOsN8fxgfelV1RIePuvXv5eDEvyFkELa2gI=' blob:; img-src data: blob:; media-src blob:; style-src 'unsafe-inline' blob:; font-src blob:; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; script-src 'sha256-31iq2lHDXEcx2g6YjLnN5BqIrQKfMrhs3rAE2GPZqBY=' blob:; img-src data: blob:; media-src blob:; style-src 'unsafe-inline' blob:; font-src blob:; object-src 'none'">
 <meta name="theme-color" content="#F3F2EE">
 <title>mono · Private preview</title>
 <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEn0lEQVR42uVXPYwUZRh+3ndmd2fvLpCb+WbxkqUgHsScQtDGShONhVywMSIxWmuCiaHSQvwBGoLYGC00sVXj2RppgITCysQYAjGEYCFKwd0ecrczu7Mz32PxzXqbYzl24QKFX/JlJ9/M+/M97/P+LHBfi+r2/2/RAwBjkmeMSZ4dPBt3+fflBvGFe5I9D/z2UZS8HsdkHJNRlLxxryjImMYFgEQRJkU6FwG/6c6La2Tt8aUltAEQEI6qcVwGKyBWNXlXJNgOZBbIrEhtu2ryHiB2XJ1jIEAFwK1bOzsqFb0AIACKUt4jgI6I3XPjRnDV6RW72QgIIPR9nBCpTgA5ARG3c4pUJ6zliRJ+2WQE6AFSRNHKc6r1s2ReDCFcIVLxrO09v7RUP9eX2QwEBFgonfBPOZFh6LKv7hRA38nc/YIy6u2Nab8pMvElmRaA3CHdWIjUPTJ5a3Fx8qtRUNAR0o7N5s2Q9I+S+br4kgDt2haQuSX1WLPJ0MHykd5PCBQQm6bVI6rVR4Be4Rxg7oxXRKSubtcUUA/IctWgkabJ+y4TPpZ7DMH3HnDAhmH3MVX9FbA+YCkS+O6mBNC9SfImIBnALYBMqwY1h02vsNbubrVqvwMLCrxajOlAn/nJj6q1fWQmIgHI7KoIviOL091u79LKytalvkQcp7MAn7SW+1SDl63Nfl5aqs+PmhG31XtjOvNxnNs4Jo3ptozpHI5jTg1yJIrSQ8b0Poui9kuDGsLw1pwxOY3p7B+zT1AA6uzs5VoUpb81GmQc984b88/OgW+qwDk/itJv3Xuy0SCjKH3bGaLXbLIeRWkSRcnluTlWy+FllLpD391+5Z1t20hj0gXgcm3tnbtJHKezxqQ0ptMzJunEMXNjkouOO5Q4TmejKE0aDdKY9uFB3RtkARWAnZm5ZYDayaLITi8uBgeBXd0yjnlZcZDnQddlg3jlmQdIChwgILSWT6sGdWuzHPA+aDS4DUCxfoTTIfXeZlnlUwB/W1s96JRT10gkFqAuL8ufpHwiUhWRekAWXVKOl9+LiBwGCLKwIrXQ2uTYXfpEH9rVvY50q/Pu/JdKGVcZUqQQhisvxHH+dhyv7u2/MSY96XQkuTGpNaabG5Plxqw+tQEh/5vzzsRxYY3pXTEmf20IQb2SC/76mIbh4hZjup8742nuOJLSmCQvHTq73gEZzPkwbL/ieRMLZFqIBB4gsDY7TxZfAzzTak3+NQy7OE4fJWU/KYdUq7vI1AKiw/pEUSQHWq3JH/o2pT9mzcwgyLL0gkh1B5DRnQtF6uoqW+cWgEsArpC4ARAibACyk8QTqvUJF/POHZoVLVAVMvujWq3vvn4dnQFIpQjD1SOeN3mcTApX09c8d7++J1IZzh72AORln5AN+ostRCa8omh/2GpNHQfoCUCZnk6bqnpJRCeAvJxybjfjBgFhmYllBCll0xqltRPwSdrEWju3vFy/poBQlUdVa1NAXub5YIvtb5QpRC3Tt/+3TO4sM0xHnqvWplRxFBDK9HT6ou8HP+EhLLI9L1GUfiNS3U12i43jt6mmrUjNI7MLQ+vzA8TgIdou17/yM2gnV1NG8wAAAABJRU5ErkJggg==">
@@ -66,7 +66,7 @@ footer{min-height:clamp(20px,3vh,40px)}
   const bytes = str => Uint8Array.from(atob(str), c => c.charCodeAt(0));
   const utf8 = str => new TextEncoder().encode(str);
   const asText = arr => new TextDecoder().decode(arr);
-  const locked = bytes('H75j5EinOWx4FsCGJ4QgRI3V9wSrfP8cxuvoYBoijzPeGG85Cop91/IiX64ueWlk/bmqapKbtR9j49p1');
+  const locked = bytes('g8/7YJ3O3ufq1VPoP9bNZ/HDIKJeRSDQvo89K5cL92kSLngbMv3WbEUAdKHIB+TmRHImSHiKDnLA5yB9');
   const decrypt = (key, name, bytes) => crypto.subtle.decrypt({
     name:'AES-GCM', iv:bytes.subarray(0,12), additionalData:utf8(name)
   }, key, bytes.subarray(12));
@@ -100,14 +100,14 @@ footer{min-height:clamp(20px,3vh,40px)}
       const seed = await crypto.subtle.importKey('raw',value,'PBKDF2',false,['deriveKey']);
       value.fill(0);
       const wrapper = await crypto.subtle.deriveKey({
-        name:'PBKDF2', hash:'SHA-256', iterations:600000, salt:bytes('TYFXopDjVxQZYEdUvo8ypA==')
+        name:'PBKDF2', hash:'SHA-256', iterations:600000, salt:bytes('P60KAMJnsYgWWRsrSeZYMQ==')
       },seed,{name:'AES-GCM',length:256},false,['decrypt']);
       const raw = await decrypt(wrapper,'preview',locked);
       verified = true;
       const key = await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
       new Uint8Array(raw).fill(0);
       label.textContent = 'Opening…';
-      const pack = await get(key,'assets','15836d5e5800cd7d750cca39243aa1747317fd2b.bin');
+      const pack = await get(key,'assets','ac574f7ac57ff2b9666c2435098161de78534d4d.bin');
       const n = new DataView(pack).getUint32(0);
       const manifest = JSON.parse(asText(new Uint8Array(pack,4,n)));
       const read = name => {
