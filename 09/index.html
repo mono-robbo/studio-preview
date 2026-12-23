@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self'; script-src 'sha256-19N/Z8Ux0M7w/cToGcVcfKP9OR7ZwGFHh+PyU/LFJ7U=' blob:; img-src data: blob:; media-src blob:; style-src 'unsafe-inline' blob:; font-src blob:; object-src 'none'">
+<meta name="theme-color" content="#F3F2EE">
+<title>mono · Private preview 09</title>
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEn0lEQVR42uVXPYwUZRh+3ndmd2fvLpCb+WbxkqUgHsScQtDGShONhVywMSIxWmuCiaHSQvwBGoLYGC00sVXj2RppgITCysQYAjGEYCFKwd0ecrczu7Mz32PxzXqbYzl24QKFX/JlJ9/M+/M97/P+LHBfi+r2/2/RAwBjkmeMSZ4dPBt3+fflBvGFe5I9D/z2UZS8HsdkHJNRlLxxryjImMYFgEQRJkU6FwG/6c6La2Tt8aUltAEQEI6qcVwGKyBWNXlXJNgOZBbIrEhtu2ryHiB2XJ1jIEAFwK1bOzsqFb0AIACKUt4jgI6I3XPjRnDV6RW72QgIIPR9nBCpTgA5ARG3c4pUJ6zliRJ+2WQE6AFSRNHKc6r1s2ReDCFcIVLxrO09v7RUP9eX2QwEBFgonfBPOZFh6LKv7hRA38nc/YIy6u2Nab8pMvElmRaA3CHdWIjUPTJ5a3Fx8qtRUNAR0o7N5s2Q9I+S+br4kgDt2haQuSX1WLPJ0MHykd5PCBQQm6bVI6rVR4Be4Rxg7oxXRKSubtcUUA/IctWgkabJ+y4TPpZ7DMH3HnDAhmH3MVX9FbA+YCkS+O6mBNC9SfImIBnALYBMqwY1h02vsNbubrVqvwMLCrxajOlAn/nJj6q1fWQmIgHI7KoIviOL091u79LKytalvkQcp7MAn7SW+1SDl63Nfl5aqs+PmhG31XtjOvNxnNs4Jo3ptozpHI5jTg1yJIrSQ8b0Poui9kuDGsLw1pwxOY3p7B+zT1AA6uzs5VoUpb81GmQc984b88/OgW+qwDk/itJv3Xuy0SCjKH3bGaLXbLIeRWkSRcnluTlWy+FllLpD391+5Z1t20hj0gXgcm3tnbtJHKezxqQ0ptMzJunEMXNjkouOO5Q4TmejKE0aDdKY9uFB3RtkARWAnZm5ZYDayaLITi8uBgeBXd0yjnlZcZDnQddlg3jlmQdIChwgILSWT6sGdWuzHPA+aDS4DUCxfoTTIfXeZlnlUwB/W1s96JRT10gkFqAuL8ufpHwiUhWRekAWXVKOl9+LiBwGCLKwIrXQ2uTYXfpEH9rVvY50q/Pu/JdKGVcZUqQQhisvxHH+dhyv7u2/MSY96XQkuTGpNaabG5Plxqw+tQEh/5vzzsRxYY3pXTEmf20IQb2SC/76mIbh4hZjup8742nuOJLSmCQvHTq73gEZzPkwbL/ieRMLZFqIBB4gsDY7TxZfAzzTak3+NQy7OE4fJWU/KYdUq7vI1AKiw/pEUSQHWq3JH/o2pT9mzcwgyLL0gkh1B5DRnQtF6uoqW+cWgEsArpC4ARAibACyk8QTqvUJF/POHZoVLVAVMvujWq3vvn4dnQFIpQjD1SOeN3mcTApX09c8d7++J1IZzh72AORln5AN+ostRCa8omh/2GpNHQfoCUCZnk6bqnpJRCeAvJxybjfjBgFhmYllBCll0xqltRPwSdrEWju3vFy/poBQlUdVa1NAXub5YIvtb5QpRC3Tt/+3TO4sM0xHnqvWplRxFBDK9HT6ou8HP+EhLLI9L1GUfiNS3U12i43jt6mmrUjNI7MLQ+vzA8TgIdou17/yM2gnV1NG8wAAAABJRU5ErkJggg==">
+<style>
+*{box-sizing:border-box}
+:root{font-family:'Helvetica Neue',Arial,sans-serif;color:#121212;background:#F3F2EE;--blue:#1414F7}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;padding:clamp(24px,4.3vw,68px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;font-size:clamp(14px,1.2vw,18px);letter-spacing:-.025em}
+header svg{width:clamp(92px,10vw,150px);height:auto;display:block}
+main{width:min(100%,378px);margin:auto;padding:44px 0 0;text-align:center}
+main>svg{display:block;margin:0 auto clamp(32px,5vh,54px);width:clamp(80px,13vh,126px);height:auto}
+h1{font-size:clamp(29px,4vw,40px);letter-spacing:-.052em;font-weight:500;line-height:1.04;margin:0 0 34px}
+.field{position:relative}
+input,button{font:inherit;letter-spacing:-.02em;color:inherit}
+input{display:block;width:100%;height:56px;border:1px solid #918F8B;border-radius:10px;background:transparent;padding:0 72px 0 17px;font-size:18px}
+input::placeholder{color:#636260;opacity:1}
+input:focus{outline:2px solid var(--blue);outline-offset:-1px;border-color:transparent}
+input[aria-invalid=true]{border-color:#9B2500}
+button{cursor:pointer;border:0}
+button:focus-visible{outline:2px solid #121212;outline-offset:4px}
+#toggle{position:absolute;right:5px;top:6px;min-width:60px;height:44px;font-size:14px;background:transparent;color:var(--blue);font-weight:500}
+#enter{width:100%;height:56px;display:flex;align-items:center;justify-content:space-between;border-radius:10px;padding:0 18px;background:var(--blue);color:white;font-size:18px;font-weight:500;margin-top:12px}
+#enter:hover{background:#1010cf}
+#enter:disabled{opacity:.8;cursor:wait}
+#status{font-size:15px;min-height:3em;margin:16px 0 0;color:#942500;text-align:left}
+footer{min-height:clamp(20px,3vh,40px)}
+@media(max-height:540px){main{padding-top:20px}main>svg{display:none}h1{font-size:28px;margin-bottom:20px}footer{display:none}}
+</style>
+</head>
+<body>
+<header><svg xmlns="http://www.w3.org/2000/svg" width="488.8" height="104.4" viewBox="0 0 488.8 104.4" role="img" aria-label="mono"><title>mono / type</title><g fill="#1414F7" fill-rule="evenodd"><path d="M0 102.2H22V48.2C22 31.8 32.5 19.7 48.5 19.7C62 19.7 68 28.3 68 44.2V102.2H90V48.2C90 31.8 100.5 19.7 116.5 19.7C130 19.7 136 28.3 136 44.2V102.2H158V40.2C158 15.4 146 0.2 123 0.2C108 0.2 95 6.75 83 18C77 6.4 67.4 0.2 55 0.2C40 0.2 28 7.1 21.35 18V2.2H0V102.2Z"/><path d="M272.4 52.2C272.4 23.37074 249.02926 0 220.2 0C191.37074 0 168 23.37074 168 52.2C168 81.02926 191.37074 104.4 220.2 104.4C249.02926 104.4 272.4 81.02926 272.4 52.2ZM250.4 52.2C250.4 70.31494 236.879 85 220.2 85C203.521 85 190 70.31494 190 52.2C190 34.08506 203.521 19.4 220.2 19.4C236.879 19.4 250.4 34.08506 250.4 52.2Z"/><path d="M282.4 102.2H304.4V48.2C304.4 31.8 314.9 19.7 331.9 19.7C345.4 19.7 352.4 28.3 352.4 44.2V102.2H374.4V40.2C374.4 15.4 362.4 0.2 338.4 0.2C323.4 0.2 310.4 7.1 303.75 18V2.2H282.4V102.2Z"/><path d="M488.8 52.2C488.8 23.37074 465.42926 0 436.6 0C407.77074 0 384.4 23.37074 384.4 52.2C384.4 81.02926 407.77074 104.4 436.6 104.4C465.42926 104.4 488.8 81.02926 488.8 52.2ZM466.8 52.2C466.8 70.31494 453.279 85 436.6 85C419.921 85 406.4 70.31494 406.4 52.2C406.4 34.08506 419.921 19.4 436.6 19.4C453.279 19.4 466.8 34.08506 466.8 52.2Z"/></g></svg><span>Private preview 09</span></header>
+<main>
+<svg xmlns="http://www.w3.org/2000/svg" width="112.0" height="97.0" viewBox="0 0 112.0 97.0" role="img" aria-label="mono"><title>mono / symbol</title><g fill="#1414F7" fill-rule="evenodd"><path d="M56 0L112 97H0ZM23.30825 67.74725C39.06825 45.09225 59.75325 41.15225 78.46825 50.01725C82.40825 76.61225 43.99325 85.47725 23.30825 67.74725Z"/><circle cx="63.49625" cy="57.89725" r="10.29325"/></g></svg>
+<h1>Enter password</h1>
+<form id="unlock" method="post">
+<div class="field">
+<input id="pass" aria-label="Preview password" aria-describedby="status" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Password" required>
+<button id="toggle" type="button" aria-controls="pass" aria-label="Show password">Show</button>
+</div>
+<button id="enter" type="submit" disabled><span>View site</span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><path d="M2 12h19M13 4l8 8-8 8"/></svg></button>
+<p id="status" role="alert" aria-live="polite"></p>
+<noscript>This preview needs JavaScript to unlock.</noscript>
+</form>
+</main>
+<footer></footer>
+<script>(() => {
+  'use strict';
+  if (location.protocol === 'http:' && location.hostname !== '127.0.0.1' && location.hostname !== 'localhost') {
+    location.replace('https://' + location.host + location.pathname);
+    return;
+  }
+  const el = id => document.getElementById(id);
+  const form = el('unlock'), input = el('pass'), toggle = el('toggle'), enter = el('enter'), message = el('status');
+  if (!window.crypto?.subtle || window.top !== window.self) {
+    message.textContent = 'Open this preview directly in a browser over HTTPS.';
+    return;
+  }
+  const bytes = str => Uint8Array.from(atob(str), c => c.charCodeAt(0));
+  const utf8 = str => new TextEncoder().encode(str);
+  const asText = arr => new TextDecoder().decode(arr);
+  const locked = bytes('iiZoZPUDhuPGN2HJT4D+Ux3uObYwgRNISOymkOmnMj/VBo8fktiC/TjEz84QvOTl8HhW19sSgNlWR8sI');
+  const decrypt = (key, name, bytes) => crypto.subtle.decrypt({
+    name:'AES-GCM', iv:bytes.subarray(0,12), additionalData:utf8(name)
+  }, key, bytes.subarray(12));
+  const get = async (key, name, file) => {
+    const response = await fetch('data/' + file, {credentials:'omit', redirect:'error',referrerPolicy:'no-referrer'});
+    if (!response.ok) throw new Error('Asset unavailable');
+    return decrypt(key, name, new Uint8Array(await response.arrayBuffer()));
+  };
+  toggle.onclick = () => {
+    input.type = input.type === 'password' ? 'text' : 'password';
+    toggle.textContent = input.type === 'password' ? 'Show' : 'Hide';
+    toggle.setAttribute('aria-label',toggle.textContent + ' password');
+    input.focus();
+  };
+  input.oninput = () => { input.removeAttribute('aria-invalid'); message.textContent = ''; };
+  form.onsubmit = async e => {
+    e.preventDefault();
+    if (enter.disabled) return;
+    enter.disabled = true;
+    const label = enter.firstElementChild;
+    label.textContent = 'Checking…';
+    message.textContent = '';
+    input.type = 'password';
+    toggle.textContent = 'Show';
+    toggle.setAttribute('aria-label','Show password');
+    const value = utf8(input.value.trim());
+    input.value = '';
+    input.readOnly = true;
+    let verified = false;
+    try {
+      const seed = await crypto.subtle.importKey('raw',value,'PBKDF2',false,['deriveKey']);
+      value.fill(0);
+      const wrapper = await crypto.subtle.deriveKey({
+        name:'PBKDF2', hash:'SHA-256', iterations:600000, salt:bytes('E+qpQcHExSx0AGEfvo6o/Q==')
+      },seed,{name:'AES-GCM',length:256},false,['decrypt']);
+      const raw = await decrypt(wrapper,'preview',locked);
+      verified = true;
+      const key = await crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt']);
+      new Uint8Array(raw).fill(0);
+      label.textContent = 'Opening…';
+      const pack = await get(key,'assets','c6b7d2dffac897ec81e9fc16ae1e5af3fc7ec3d8.bin');
+      const n = new DataView(pack).getUint32(0);
+      const manifest = JSON.parse(asText(new Uint8Array(pack,4,n)));
+      const read = name => {
+        const [start,len] = manifest.files[name];
+        return new Uint8Array(pack,4+n+start,len);
+      };
+      const script = URL.createObjectURL(new Blob([manifest.adapter],{type:'text/javascript'}));
+      try {
+        const {default:start} = await import(script);
+        await start(manifest, read, name => get(key,name,manifest.movies[name]));
+      } finally { URL.revokeObjectURL(script); }
+    } catch (error) {
+      input.readOnly = false;
+      if (verified) {
+        message.textContent = 'Couldn’t load the preview. Check your connection and try again.';
+        console.error('Preview failed to load',error.name,error.message);
+      } else {
+        input.setAttribute('aria-invalid','true');
+        message.textContent = 'Incorrect password. Please try again.';
+      }
+      enter.disabled = false;
+      label.textContent = 'View site';
+      input.focus();
+    }
+  };
+  enter.disabled = false;
+})();
+</script>
+</body>
+</html>
